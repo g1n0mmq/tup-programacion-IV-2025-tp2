@@ -1,0 +1,65 @@
+@url=http://localhost:5000
+
+### Crear Materia
+POST {{url}}/materias
+Content-Type: application/json
+
+{
+   "nombre": "Programacion 2"
+}
+
+
+### Crear Alumno
+POST {{url}}/alumnos
+Content-Type: application/json
+
+{
+   "nombre": "Pioli Tizon Ramiro",
+   "ID_materia": 1,
+   ["nota1": 8,
+   "nota2": 9,
+   "nota3": 10]
+}
+
+### 
+POST {{url}}/alumnos
+Content-Type: application/json
+
+{
+   "nombre": "Lucas Selva",
+   "ID_materia": 2,
+   "nota1": 6,
+   "nota2": 7,
+   "nota3": 7
+}
+
+###
+POST {{url}}/alumnos
+Content-Type: application/json
+
+{
+   "nombre": "Jose Nuñez",
+   "ID_materia": 1,
+   "nota1": 4,
+   "nota2": 5,
+   "nota3": 5
+}
+
+### Modificar Alumno por ID 
+PUT {{url}}/alumnos/1
+Content-Type: application/json
+
+{
+   "nombre": "Pioli Tizon Ramiro",
+   "ID_materia": 1,
+   "nota1": 3,
+   "nota2": 3,
+   "nota3": 6
+}
+
+### Obtener todos los Alumnos
+GET {{url}}/alumnos
+
+
+### Eliminar Alumno 
+DELETE {{url}}/alumnos/3

@@ -1,0 +1,52 @@
+@url = http://localhost:5000
+
+### todas las tareas
+GET {{url}}/tareas
+
+### solo incompletas
+GET {{url}}/tareas?completada=false
+
+### solo completadas
+GET {{url}}/tareas?completada=true
+
+### crear nueva
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+   "nombre": "estudiar para el examen de programacion 4"
+}
+
+### probar sin nombre
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+   "nombre": ""
+}
+
+
+### modificar tarea 
+PUT {{url}}/tareas/1
+Content-Type: application/json
+
+{
+   "nombre": "aprender a usar linux",
+   "completada": true
+}
+
+### modificar tarea sin nombre
+PUT {{url}}/tareas/1
+Content-Type: application/json
+
+{
+   "nombre": "",
+   "completada": true
+}
+
+
+
+### eliminar tarea 
+DELETE {{url}}/tareas/1
+
+
